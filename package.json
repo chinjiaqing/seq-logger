@@ -1,0 +1,39 @@
+{
+	"name": "seq-logger",
+	"version": "1.0.0",
+	"description": "A lightweight, environment-agnostic Seq logging library with batching support.",
+	"type": "module",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"require": "./dist/index.cjs"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup src/index.ts --format esm,cjs --dts --clean --out-dir dist",
+		"dev": "tsx watch src/index.ts"
+	},
+	"keywords": [
+		"seq",
+		"logger",
+		"uniapp",
+		"fetch"
+	],
+	"author": "https://github.com/chinjiaqing",
+	"license": "ISC",
+	"devDependencies": {
+		"@antfu/eslint-config": "^8.2.0",
+		"@types/node": "^22.0.0",
+		"eslint": "^10.2.0",
+		"tsup": "^8.5.1",
+		"tsx": "^4.21.0",
+		"typescript": "^6.0.3"
+	}
+}
